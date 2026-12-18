@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding:0;
+    box-sizing: border-box;
+}
+
+#on{
+    height: 40px;
+    width: 90px;
+    margin-left: 20px;
+    font-size: 18px;
+    background-color: thistle;
+    border-radius: 10px;
+}
+
+#off,#show-balance{
+    height: 40px;
+    width: 140px;
+    margin-left: 20px;
+    font-size: 18px;
+    background-color: thistle;
+    border-radius: 10px;
+}
+
+#
